@@ -3,11 +3,13 @@ class Faktorenfinden {
   public  void primfaktoren ( int n){
     
   
-        int[][] Primzahlen =new int[2][n/2];
+        int[][] Primzahlen =new int[2][(n/2)];
         int m=n;
         int wievielterprimfaktor=0;
 
-        for(int i=2; i<= Math.sqrt(n); i++){
+        for(int i=2; i<= n; i++){
+
+
             for(; m % i == 0;){
                 Primzahlen[0][wievielterprimfaktor]=i;
                 Primzahlen[1][wievielterprimfaktor]=1;
@@ -22,8 +24,8 @@ class Faktorenfinden {
             }
         }
 
-        for(int i = 0; i < Primzahlen.length && Primzahlen[0][i]>0 ; i++){
-            System.out.print(Primzahlen[0][i] + "^"  +  Primzahlen[1][i]   );
+        for(int i = 0; i <= n/2 && Primzahlen[0][i]>0 ; i++){
+            System.out.print(Primzahlen[0][i] + "^"  +  Primzahlen[1][i] +", "  );
         };
         
    }
