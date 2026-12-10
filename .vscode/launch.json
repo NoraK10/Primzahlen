@@ -15,7 +15,8 @@
             "name": "Faktorenfinden",
             "request": "launch",
             "mainClass": "Faktorenfinden",
-            "projectName": "Primzahlen_930d0a0c"
+            "projectName": "Primzahlen_930d0a0c",
+            "args": ["57"]
         }
     ]
 }
