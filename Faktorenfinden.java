@@ -1,11 +1,35 @@
+//Seite:
+//Zeile für Zahl, Button zum Starten
+//Beim Drücken wird das Programm mit übergabe der eingegebenen Zahl übergeben
+//Zahlen werden Ausgegeben
+
+import java.util.Scanner;
+
 class Faktorenfinden {
     static int[][] Primzahlen;
     public static void main(String[] args){
      int k = 5;
+     Scanner scan= new Scanner(System.in);
+     boolean läuft=false;
+     while (läuft==false) {
+        
+     System.out.println("Zu zerlegende Zahl >=2:");
      
-        try{        k=Integer.parseInt(args[0]);} catch(Exception e){};
+
+     boolean zahleingegeben=false;
+     
+     while(zahleingegeben==false){
+        try{k=scan.nextInt();
+        zahleingegeben=true;
+        }
+        catch(Exception e){};
+     }
+     
+        
      
         primfaktoren(k);
+
+    }
 
         
     }
@@ -37,6 +61,7 @@ class Faktorenfinden {
 
             }
         }
+        System.out.print("Primteiler: ");
         for(int i = 0; i < n/2 && Primzahlen[0][i]>0 ; i++){
             System.out.print(Primzahlen[0][i] + "^"  +  Primzahlen[1][i] +", "  );}
         
